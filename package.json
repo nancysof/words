@@ -1,0 +1,20 @@
+{
+  "name": "wordin",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix web",
+    "build": "npm run build --prefix web",
+    "start": "npm run start --prefix web",
+    "lint": "npm run lint --prefix web",
+    "db:push": "npm run db:push --prefix web",
+    "db:generate": "npm run db:generate --prefix web",
+    "db:studio": "npm run db:studio --prefix web",
+    "db:seed": "npm run db:seed --prefix web",
+    "db:backfill": "npm run db:backfill --prefix web",
+    "db:backfill-phonetics": "npm run db:backfill-phonetics --prefix web --",
+    "db:import-maimemo-csv": "npm run db:import-maimemo-csv --prefix web --",
+    "db:migrate-learned": "npm run db:migrate-learned --prefix web",
+    "db:merge-preset": "npm run db:merge-preset --prefix web",
+    "db:refresh-ielts-examples": "npm run db:refresh-ielts-examples --prefix web"
+  }
+}
